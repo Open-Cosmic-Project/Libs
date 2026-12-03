@@ -1,0 +1,16 @@
+[package]
+name = "sudo-conf"
+description = "Parser y validador de /etc/sudo.d/sudo.conf (CosmicOS)"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[dependencies]
+serde = { workspace = true }
+toml = "0.8"
+libc = "0.2"
+
+[dev-dependencies]
+tempfile = "3"
